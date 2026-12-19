@@ -3,13 +3,13 @@
     "id": "chat-translator-mod",
     "version": "${version}",
     "name": "Chat Translator Mod",
-    "description": "A simple mod to translate text using Google Translate!",
+    "description": "Translate chat messages and item tooltips with one click or key press, using your own Google Apps Script translation API.",
     "authors": [
         "Nuyuchi"
     ],
     "contact": {
-        "homepage": "https://fabricmc.net/",
-        "sources": "https://github.com/FabricMC/fabric-example-mod"
+        "homepage": "https://modrinth.com/mod/translation-mod",
+        "sources": "https://github.com/nuyu3n/fabric-translator-mod"
     },
     "license": "Apache-2.0",
     "icon": "assets/chat-translator-mod/icon.png", 
