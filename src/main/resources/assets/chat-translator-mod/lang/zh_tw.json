@@ -1,6 +1,8 @@
 {
   "key.translator.settings": "開啟翻譯模組設定",
+  "key.translator.translate_latest": "翻譯最新的聊天訊息",
   "category.translator": "翻譯模組",
+  "key.category.chat-translator-mod.translator": "翻譯模組",
   "translator.chat.translate_button.label": "譯",
   "translator.chat.translate_button.hover": "點擊翻譯",
   "translator.chat.result_prefix": "【%s】 ",
@@ -8,6 +10,7 @@
   "translator.error.http_status": "§c翻譯錯誤：API 狀態碼 %s",
   "translator.error.html_response": "§c翻譯錯誤：API 回傳了 HTML。請檢查 URL / 權限 / GAS 設定。",
   "translator.error.request": "§c翻譯錯誤：%s",
+  "translator.error.no_message": "§c翻譯錯誤：目前沒有可翻譯的訊息。",
   "screen.translator.settings.title": "翻譯 MOD 設定",
   "screen.translator.settings.api_url": "API URL",
   "screen.translator.settings.target_language": "目標語言",

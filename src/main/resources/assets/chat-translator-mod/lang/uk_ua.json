@@ -1,6 +1,8 @@
 {
   "key.translator.settings": "Відкрити налаштування мода перекладу",
+  "key.translator.translate_latest": "Перекласти останнє повідомлення чату",
   "category.translator": "Мод перекладу",
+  "key.category.chat-translator-mod.translator": "Мод перекладу",
   "translator.chat.translate_button.label": "П",
   "translator.chat.translate_button.hover": "Натисніть, щоб перекласти",
   "translator.chat.result_prefix": "【%s】 ",
@@ -8,6 +10,7 @@
   "translator.error.http_status": "§cПомилка перекладу: код відповіді API %s",
   "translator.error.html_response": "§cПомилка перекладу: API повернув HTML. Перевірте URL/дозволи/налаштування GAS.",
   "translator.error.request": "§cПомилка перекладу: %s",
+  "translator.error.no_message": "§cПомилка перекладу: поки немає повідомлень для перекладу.",
   "screen.translator.settings.title": "Налаштування MOD перекладу",
   "screen.translator.settings.api_url": "URL API",
   "screen.translator.settings.target_language": "Цільова мова",

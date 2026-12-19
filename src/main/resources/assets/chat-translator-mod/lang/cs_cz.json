@@ -1,6 +1,8 @@
 {
   "key.translator.settings": "Otevřít nastavení překladače",
+  "key.translator.translate_latest": "Přeložit nejnovější zprávu v chatu",
   "category.translator": "Překladač mod",
+  "key.category.chat-translator-mod.translator": "Překladač mod",
   "translator.chat.translate_button.label": "P",
   "translator.chat.translate_button.hover": "Klikni pro překlad",
   "translator.chat.result_prefix": "【%s】 ",
@@ -8,6 +10,7 @@
   "translator.error.http_status": "§cChyba překladu: stavový kód API %s",
   "translator.error.html_response": "§cChyba překladu: API vrátilo HTML. Zkontroluj URL/oprávnění/nastavení GAS.",
   "translator.error.request": "§cChyba překladu: %s",
+  "translator.error.no_message": "§cChyba překladu: Zatím není co přeložit.",
   "screen.translator.settings.title": "Nastavení MODu překladače",
   "screen.translator.settings.api_url": "API URL",
   "screen.translator.settings.target_language": "Cílový jazyk",

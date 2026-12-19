@@ -54,6 +54,8 @@ public class TranslatorSettingsScreen extends Screen {
         
         String currentLang = TranslatorModClient.getTargetLanguage();
         this.languageBox.setValue(currentLang != null ? currentLang : "ja");
+        this.languageBox.setHint(Component.translatable("screen.translator.settings.target_language_hint")
+            .withStyle(EditBox.DEFAULT_HINT_STYLE));
         this.addRenderableWidget(this.languageBox);
 
         this.addRenderableWidget(Button.builder(
@@ -79,8 +81,8 @@ public class TranslatorSettingsScreen extends Screen {
     }
 
     @Override
-    public void extractRenderState(net.minecraft.client.gui.GuiGraphicsExtractor guiGraphicsExtractor, int mouseX, int mouseY, float partialTick) {
-        super.extractRenderState(guiGraphicsExtractor, mouseX, mouseY, partialTick);
+    public void extractRenderState(net.minecraft.client.gui.GuiGraphicsExtractor guiGraphicsExtractor) {
+        super.extractRenderState(guiGraphicsExtractor);
 
         guiGraphicsExtractor.centeredText(this.font, this.title.getString(), this.width / 2, this.panelTop + 12, 0xFFFFFFFF);
 
@@ -127,7 +129,11 @@ public class TranslatorSettingsScreen extends Screen {
 
     @Override
     public void onClose() {
-        super.onClose();
+        if (this.minecraft != null) {
+            this.minecraft.gui.setScreen(this.previousScreen);
+        } else {
+            super.onClose();
+        }
     }
 
     @Override

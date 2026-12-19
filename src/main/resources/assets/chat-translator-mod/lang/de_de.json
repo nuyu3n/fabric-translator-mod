@@ -1,6 +1,8 @@
 {
   "key.translator.settings": "Übersetzungs-Mod-Einstellungen öffnen",
+  "key.translator.translate_latest": "Neueste Chatnachricht übersetzen",
   "category.translator": "Übersetzungs-Mod",
+  "key.category.chat-translator-mod.translator": "Übersetzungs-Mod",
   "translator.chat.translate_button.label": "Ü",
   "translator.chat.translate_button.hover": "Klicken zum Übersetzen",
   "translator.chat.result_prefix": "【%s】 ",
@@ -8,6 +10,7 @@
   "translator.error.http_status": "§cÜbersetzungsfehler: API-Statuscode %s",
   "translator.error.html_response": "§cÜbersetzungsfehler: API hat HTML zurückgegeben. URL/Berechtigungen/GAS-Einstellungen prüfen.",
   "translator.error.request": "§cÜbersetzungsfehler: %s",
+  "translator.error.no_message": "§cÜbersetzungsfehler: Noch keine Nachricht zum Übersetzen.",
   "screen.translator.settings.title": "Einstellungen des Übersetzungs-MODs",
   "screen.translator.settings.api_url": "API-URL",
   "screen.translator.settings.target_language": "Zielsprache",

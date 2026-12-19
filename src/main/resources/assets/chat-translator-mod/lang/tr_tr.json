@@ -1,6 +1,8 @@
 {
   "key.translator.settings": "Çeviri mod ayarlarını aç",
+  "key.translator.translate_latest": "En son sohbet mesajını çevir",
   "category.translator": "Çeviri modu",
+  "key.category.chat-translator-mod.translator": "Çeviri modu",
   "translator.chat.translate_button.label": "Ç",
   "translator.chat.translate_button.hover": "Çevirmek için tıkla",
   "translator.chat.result_prefix": "【%s】 ",
@@ -8,6 +10,7 @@
   "translator.error.http_status": "§cÇeviri hatası: API durum kodu %s",
   "translator.error.html_response": "§cÇeviri hatası: API HTML döndürdü. URL/izinler/GAS ayarlarını kontrol et.",
   "translator.error.request": "§cÇeviri hatası: %s",
+  "translator.error.no_message": "§cÇeviri hatası: Henüz çevrilecek mesaj yok.",
   "screen.translator.settings.title": "Çeviri MOD Ayarları",
   "screen.translator.settings.api_url": "API URL",
   "screen.translator.settings.target_language": "Hedef dil",

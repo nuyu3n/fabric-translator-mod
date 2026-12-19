@@ -1,6 +1,8 @@
 {
   "key.translator.settings": "Deschide setările modului de traducere",
+  "key.translator.translate_latest": "Tradu cel mai recent mesaj din chat",
   "category.translator": "Mod Traducător",
+  "key.category.chat-translator-mod.translator": "Mod Traducător",
   "translator.chat.translate_button.label": "Tr",
   "translator.chat.translate_button.hover": "Click pentru a traduce",
   "translator.chat.result_prefix": "【%s】 ",
@@ -8,6 +10,7 @@
   "translator.error.http_status": "§cEroare de traducere: cod de stare API %s",
   "translator.error.html_response": "§cEroare de traducere: API-ul a returnat HTML. Verifică URL/permisiuni/setările GAS.",
   "translator.error.request": "§cEroare de traducere: %s",
+  "translator.error.no_message": "§cEroare de traducere: Încă nu există niciun mesaj de tradus.",
   "screen.translator.settings.title": "Setări MOD Traducător",
   "screen.translator.settings.api_url": "API URL",
   "screen.translator.settings.target_language": "Limba țintă",

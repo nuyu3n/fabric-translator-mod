@@ -1,6 +1,8 @@
 {
   "key.translator.settings": "打开翻译模组设置",
+  "key.translator.translate_latest": "翻译最新的聊天消息",
   "category.translator": "翻译模组",
+  "key.category.chat-translator-mod.translator": "翻译模组",
   "translator.chat.translate_button.label": "译",
   "translator.chat.translate_button.hover": "点击翻译",
   "translator.chat.result_prefix": "【%s】 ",
@@ -8,6 +10,7 @@
   "translator.error.http_status": "§c翻译错误：API 状态码 %s",
   "translator.error.html_response": "§c翻译错误：API 返回了 HTML。请检查 URL/权限/GAS 设置。",
   "translator.error.request": "§c翻译错误：%s",
+  "translator.error.no_message": "§c翻译错误：暂无可翻译的消息。",
   "screen.translator.settings.title": "翻译 MOD 设置",
   "screen.translator.settings.api_url": "API URL",
   "screen.translator.settings.target_language": "目标语言",

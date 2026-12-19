@@ -14,8 +14,14 @@ import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.atomic.AtomicInteger;
 
+import com.mojang.blaze3d.platform.InputConstants;
+import com.nuyuchi.translator.client.gui.TranslatorSettingsScreen;
+
 import net.fabricmc.api.ClientModInitializer;
+import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
+import net.fabricmc.fabric.api.client.keymapping.v1.KeyMappingHelper;
 import net.fabricmc.loader.api.FabricLoader;
+import net.minecraft.client.KeyMapping;
 import net.minecraft.client.Minecraft;
 import net.minecraft.network.chat.ClickEvent;
 import net.minecraft.network.chat.Component;
@@ -23,6 +29,7 @@ import net.minecraft.network.chat.HoverEvent;
 import net.minecraft.network.chat.MessageSignature;
 import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.network.chat.Style;
+import net.minecraft.resources.Identifier;
 import net.minecraft.sounds.SoundEvents;
 
 public class TranslatorModClient implements ClientModInitializer {
@@ -36,6 +43,10 @@ public class TranslatorModClient implements ClientModInitializer {
     
     private static final Map<String, String> translationCache = new ConcurrentHashMap<>();
 
+    private static volatile String lastTranslatableText = null;
+    private static KeyMapping openSettingsKey;
+    private static KeyMapping translateLatestKey;
+
     private static final HttpClient HTTP_CLIENT = HttpClient.newBuilder()
             .followRedirects(HttpClient.Redirect.NORMAL)
             .connectTimeout(Duration.ofSeconds(10))
@@ -45,6 +56,35 @@ public class TranslatorModClient implements ClientModInitializer {
     public void onInitializeClient() {
         TranslatorMod.LOGGER.info("Translator Client Mod is loading!");
         loadConfig();
+        registerKeyMappings();
+    }
+
+    private void registerKeyMappings() {
+        KeyMapping.Category category = KeyMapping.Category.register(
+                Identifier.fromNamespaceAndPath(TranslatorMod.MOD_ID, "translator"));
+
+        openSettingsKey = KeyMappingHelper.registerKeyMapping(new KeyMapping(
+                "key.translator.settings", InputConstants.UNKNOWN.getValue(), category));
+        translateLatestKey = KeyMappingHelper.registerKeyMapping(new KeyMapping(
+                "key.translator.translate_latest", InputConstants.UNKNOWN.getValue(), category));
+
+        ClientTickEvents.END_CLIENT_TICK.register(client -> {
+            while (openSettingsKey.consumeClick()) {
+                client.gui.setScreen(new TranslatorSettingsScreen(client.gui.screen()));
+            }
+            while (translateLatestKey.consumeClick()) {
+                translateLatestMessage();
+            }
+        });
+    }
+
+    public static void translateLatestMessage() {
+        String text = lastTranslatableText;
+        if (text == null || text.isBlank()) {
+            showErrorMessage(Component.translatable("translator.error.no_message"));
+            return;
+        }
+        translateText(text);
     }
 
     private void loadConfig() {
@@ -83,6 +123,7 @@ public class TranslatorModClient implements ClientModInitializer {
 
         int messageId = messageIdCounter.incrementAndGet();
         pendingTranslations.put(messageId, plainText);
+        lastTranslatableText = plainText;
         if (messageId > 2000) {
             pendingTranslations.remove(messageId - 2000);
         }

@@ -1,6 +1,8 @@
 {
   "key.translator.settings": "Translator-instellingen openen",
+  "key.translator.translate_latest": "Nieuwste chatbericht vertalen",
   "category.translator": "Translator Mod",
+  "key.category.chat-translator-mod.translator": "Translator Mod",
   "translator.chat.translate_button.label": "Ver",
   "translator.chat.translate_button.hover": "Klik om te vertalen",
   "translator.chat.result_prefix": "【%s】 ",
@@ -8,6 +10,7 @@
   "translator.error.http_status": "§cVertaalfout: API-statuscode %s",
   "translator.error.html_response": "§cVertaalfout: API gaf HTML terug. Controleer URL/rechten/GAS-instellingen.",
   "translator.error.request": "§cVertaalfout: %s",
+  "translator.error.no_message": "§cVertaalfout: Nog geen bericht om te vertalen.",
   "screen.translator.settings.title": "Translator MOD-instellingen",
   "screen.translator.settings.api_url": "API URL",
   "screen.translator.settings.target_language": "Doeltaal",

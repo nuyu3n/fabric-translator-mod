@@ -1,6 +1,8 @@
 {
   "key.translator.settings": "Abrir configurações do mod tradutor",
+  "key.translator.translate_latest": "Traduzir a mensagem mais recente do chat",
   "category.translator": "Mod tradutor",
+  "key.category.chat-translator-mod.translator": "Mod tradutor",
   "translator.chat.translate_button.label": "T",
   "translator.chat.translate_button.hover": "Clique para traduzir",
   "translator.chat.result_prefix": "【%s】 ",
@@ -8,6 +10,7 @@
   "translator.error.http_status": "§cErro de tradução: código de status da API %s",
   "translator.error.html_response": "§cErro de tradução: a API retornou HTML. Verifique URL/permissão/configuração do GAS.",
   "translator.error.request": "§cErro de tradução: %s",
+  "translator.error.no_message": "§cErro de tradução: Ainda não há mensagem para traduzir.",
   "screen.translator.settings.title": "Configurações do MOD Tradutor",
   "screen.translator.settings.api_url": "URL da API",
   "screen.translator.settings.target_language": "Idioma de destino",

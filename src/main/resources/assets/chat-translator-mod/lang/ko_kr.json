@@ -1,6 +1,8 @@
 {
   "key.translator.settings": "번역 모드 설정 열기",
+  "key.translator.translate_latest": "최신 채팅 메시지 번역",
   "category.translator": "번역 모드",
+  "key.category.chat-translator-mod.translator": "번역 모드",
   "translator.chat.translate_button.label": "번",
   "translator.chat.translate_button.hover": "클릭하여 번역",
   "translator.chat.result_prefix": "【%s】 ",
@@ -8,6 +10,7 @@
   "translator.error.http_status": "§c번역 오류: API 응답 코드 %s",
   "translator.error.html_response": "§c번역 오류: API가 HTML을 반환했습니다. URL/권한/GAS 설정을 확인하세요.",
   "translator.error.request": "§c번역 오류: %s",
+  "translator.error.no_message": "§c번역 오류: 아직 번역할 메시지가 없습니다.",
   "screen.translator.settings.title": "번역 모드 설정",
   "screen.translator.settings.api_url": "API URL",
   "screen.translator.settings.target_language": "대상 언어",

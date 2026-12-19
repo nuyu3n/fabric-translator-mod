@@ -1,6 +1,8 @@
 {
   "key.translator.settings": "Открыть настройки мода перевода",
+  "key.translator.translate_latest": "Перевести последнее сообщение чата",
   "category.translator": "Мод перевода",
+  "key.category.chat-translator-mod.translator": "Мод перевода",
   "translator.chat.translate_button.label": "П",
   "translator.chat.translate_button.hover": "Нажмите, чтобы перевести",
   "translator.chat.result_prefix": "【%s】 ",
@@ -8,6 +10,7 @@
   "translator.error.http_status": "§cОшибка перевода: код ответа API %s",
   "translator.error.html_response": "§cОшибка перевода: API вернул HTML. Проверьте URL/права/настройки GAS.",
   "translator.error.request": "§cОшибка перевода: %s",
+  "translator.error.no_message": "§cОшибка перевода: пока нет сообщений для перевода.",
   "screen.translator.settings.title": "Настройки мода перевода",
   "screen.translator.settings.api_url": "URL API",
   "screen.translator.settings.target_language": "Целевой язык",

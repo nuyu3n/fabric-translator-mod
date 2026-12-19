@@ -1,6 +1,8 @@
 {
   "key.translator.settings": "Öppna översättarinställningar",
+  "key.translator.translate_latest": "Översätt senaste chattmeddelandet",
   "category.translator": "Översättar-mod",
+  "key.category.chat-translator-mod.translator": "Översättar-mod",
   "translator.chat.translate_button.label": "Ö",
   "translator.chat.translate_button.hover": "Klicka för att översätta",
   "translator.chat.result_prefix": "【%s】 ",
@@ -8,6 +10,7 @@
   "translator.error.http_status": "§cÖversättningsfel: API-statuskod %s",
   "translator.error.html_response": "§cÖversättningsfel: API returnerade HTML. Kontrollera URL/behörighet/GAS-inställningar.",
   "translator.error.request": "§cÖversättningsfel: %s",
+  "translator.error.no_message": "§cÖversättningsfel: Inget meddelande att översätta ännu.",
   "screen.translator.settings.title": "Inställningar för Translator MOD",
   "screen.translator.settings.api_url": "API URL",
   "screen.translator.settings.target_language": "Målspråk",

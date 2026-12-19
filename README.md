@@ -3,7 +3,7 @@ English readme is >>> https://modrinth.com/mod/translation-mod
 ***
 
 # Translator Mod
-Minecraftのチャットをワンクリックで指定の言語に翻訳するMODです。GASのAPI経由で翻訳します。Fabric環境、Minecraft Version 1.12.11または26.2で動作します。
+Minecraftのチャットをワンクリックで指定の言語に翻訳するMODです。GASのAPI経由で翻訳します。Fabric環境、Minecraft 26.4 / 26.4.1で動作します。
 
 ## 1. 前提MOD
 このMODを完全に動作させるには、以下の導入が必要です。
@@ -30,6 +30,11 @@ function doGet(e) {
 2. 一度Minecraftを起動して閉じると、`config` フォルダ内に設定ファイルが生成されます。
 3. `translator-url.txt` を開き、自身で用意した翻訳API（GASなど）のURLを貼り付けて保存してください。
 4. `translator-lang.txt` で、翻訳先の言語コード（日本語なら `ja`）を変更できます。
+
+### キー設定
+「設定 → 操作設定 → キー割り当て」の「翻訳MOD」カテゴリに、次の2つの操作があります（初期状態では未割り当て）。
+* **翻訳MOD設定を開く**: Mod Menuを開かずに設定画面を開きます。
+* **最新のチャットを翻訳**: 一番新しいチャットメッセージを、クリックせずにそのまま翻訳します。
 
 ## 4. その他
 ライセンス: Apache-2.0

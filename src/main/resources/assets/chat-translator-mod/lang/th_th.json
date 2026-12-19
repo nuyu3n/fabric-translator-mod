@@ -1,6 +1,8 @@
 {
   "key.translator.settings": "เปิดการตั้งค่าม็อดแปลภาษา",
+  "key.translator.translate_latest": "แปลข้อความแชทล่าสุด",
   "category.translator": "ม็อดแปลภาษา",
+  "key.category.chat-translator-mod.translator": "ม็อดแปลภาษา",
   "translator.chat.translate_button.label": "แปล",
   "translator.chat.translate_button.hover": "คลิกเพื่อแปล",
   "translator.chat.result_prefix": "【%s】 ",
@@ -8,6 +10,7 @@
   "translator.error.http_status": "§cข้อผิดพลาดการแปล: สถานะ API %s",
   "translator.error.html_response": "§cข้อผิดพลาดการแปล: API ส่งกลับเป็น HTML โปรดตรวจสอบ URL/สิทธิ์/การตั้งค่า GAS",
   "translator.error.request": "§cข้อผิดพลาดการแปล: %s",
+  "translator.error.no_message": "§cข้อผิดพลาดในการแปล: ยังไม่มีข้อความให้แปล",
   "screen.translator.settings.title": "การตั้งค่า MOD แปลภาษา",
   "screen.translator.settings.api_url": "API URL",
   "screen.translator.settings.target_language": "ภาษาเป้าหมาย",

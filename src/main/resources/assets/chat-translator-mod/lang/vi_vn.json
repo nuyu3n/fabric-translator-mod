@@ -1,6 +1,8 @@
 {
   "key.translator.settings": "Mở cài đặt mod dịch",
+  "key.translator.translate_latest": "Dịch tin nhắn trò chuyện mới nhất",
   "category.translator": "Mod dịch",
+  "key.category.chat-translator-mod.translator": "Mod dịch",
   "translator.chat.translate_button.label": "D",
   "translator.chat.translate_button.hover": "Nhấn để dịch",
   "translator.chat.result_prefix": "【%s】 ",
@@ -8,6 +10,7 @@
   "translator.error.http_status": "§cLỗi dịch: mã trạng thái API %s",
   "translator.error.html_response": "§cLỗi dịch: API trả về HTML. Kiểm tra URL/quyền/cài đặt GAS.",
   "translator.error.request": "§cLỗi dịch: %s",
+  "translator.error.no_message": "§cLỗi dịch: Chưa có tin nhắn nào để dịch.",
   "screen.translator.settings.title": "Cài đặt MOD Dịch",
   "screen.translator.settings.api_url": "URL API",
   "screen.translator.settings.target_language": "Ngôn ngữ đích",

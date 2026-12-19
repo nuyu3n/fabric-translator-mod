@@ -1,6 +1,8 @@
 {
   "key.translator.settings": "פתיחת הגדרות מוד התרגום",
+  "key.translator.translate_latest": "תרגם את הודעת הצ'אט האחרונה",
   "category.translator": "מוד תרגום",
+  "key.category.chat-translator-mod.translator": "מוד תרגום",
   "translator.chat.translate_button.label": "ת",
   "translator.chat.translate_button.hover": "לחץ כדי לתרגם",
   "translator.chat.result_prefix": "【%s】 ",
@@ -8,6 +10,7 @@
   "translator.error.http_status": "§cשגיאת תרגום: קוד מצב API %s",
   "translator.error.html_response": "§cשגיאת תרגום: ה-API החזיר HTML. בדוק URL/הרשאות/הגדרות GAS.",
   "translator.error.request": "§cשגיאת תרגום: %s",
+  "translator.error.no_message": "§cשגיאת תרגום: אין עדיין הודעה לתרגום.",
   "screen.translator.settings.title": "הגדרות מוד התרגום",
   "screen.translator.settings.api_url": "API URL",
   "screen.translator.settings.target_language": "שפת יעד",

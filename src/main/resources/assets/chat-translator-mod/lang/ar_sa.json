@@ -1,6 +1,8 @@
 {
   "key.translator.settings": "فتح إعدادات مود الترجمة",
+  "key.translator.translate_latest": "ترجمة أحدث رسالة دردشة",
   "category.translator": "مود الترجمة",
+  "key.category.chat-translator-mod.translator": "مود الترجمة",
   "translator.chat.translate_button.label": "ت",
   "translator.chat.translate_button.hover": "انقر للترجمة",
   "translator.chat.result_prefix": "【%s】 ",
@@ -8,6 +10,7 @@
   "translator.error.http_status": "§cخطأ في الترجمة: رمز حالة API %s",
   "translator.error.html_response": "§cخطأ في الترجمة: أعاد API استجابة HTML. تحقق من الرابط/الصلاحيات/إعدادات GAS.",
   "translator.error.request": "§cخطأ في الترجمة: %s",
+  "translator.error.no_message": "§cخطأ في الترجمة: لا توجد رسالة للترجمة بعد.",
   "screen.translator.settings.title": "إعدادات مود الترجمة",
   "screen.translator.settings.api_url": "رابط API",
   "screen.translator.settings.target_language": "اللغة المستهدفة",

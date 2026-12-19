@@ -1,6 +1,8 @@
 {
   "key.translator.settings": "Avaa käännösmodin asetukset",
+  "key.translator.translate_latest": "Käännä uusin chat-viesti",
   "category.translator": "Käännösmodi",
+  "key.category.chat-translator-mod.translator": "Käännösmodi",
   "translator.chat.translate_button.label": "K",
   "translator.chat.translate_button.hover": "Käännä napsauttamalla",
   "translator.chat.result_prefix": "【%s】 ",
@@ -8,6 +10,7 @@
   "translator.error.http_status": "§cKäännösvirhe: API:n tilakoodi %s",
   "translator.error.html_response": "§cKäännösvirhe: API palautti HTML:ää. Tarkista URL/oikeudet/GAS-asetukset.",
   "translator.error.request": "§cKäännösvirhe: %s",
+  "translator.error.no_message": "§cKäännösvirhe: Käännettävää viestiä ei ole vielä.",
   "screen.translator.settings.title": "Käännös-MODin asetukset",
   "screen.translator.settings.api_url": "API URL",
   "screen.translator.settings.target_language": "Kohdekieli",

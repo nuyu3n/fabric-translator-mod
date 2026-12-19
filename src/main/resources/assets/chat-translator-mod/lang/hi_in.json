@@ -1,6 +1,8 @@
 {
   "key.translator.settings": "अनुवाद मॉड सेटिंग खोलें",
+  "key.translator.translate_latest": "नवीनतम चैट संदेश का अनुवाद करें",
   "category.translator": "अनुवाद मॉड",
+  "key.category.chat-translator-mod.translator": "अनुवाद मॉड",
   "translator.chat.translate_button.label": "अ",
   "translator.chat.translate_button.hover": "अनुवाद करने के लिए क्लिक करें",
   "translator.chat.result_prefix": "【%s】 ",
@@ -8,6 +10,7 @@
   "translator.error.http_status": "§cअनुवाद त्रुटि: API स्थिति कोड %s",
   "translator.error.html_response": "§cअनुवाद त्रुटि: API ने HTML लौटाया। URL/अनुमति/GAS सेटिंग जांचें।",
   "translator.error.request": "§cअनुवाद त्रुटि: %s",
+  "translator.error.no_message": "§cअनुवाद त्रुटि: अनुवाद के लिए अभी कोई संदेश नहीं है।",
   "screen.translator.settings.title": "अनुवाद MOD सेटिंग",
   "screen.translator.settings.api_url": "API URL",
   "screen.translator.settings.target_language": "लक्ष्य भाषा",

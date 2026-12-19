@@ -1,6 +1,8 @@
 {
   "key.translator.settings": "Άνοιγμα ρυθμίσεων μεταφραστή",
+  "key.translator.translate_latest": "Μετάφραση του πιο πρόσφατου μηνύματος",
   "category.translator": "Mod Μεταφραστή",
+  "key.category.chat-translator-mod.translator": "Mod Μεταφραστή",
   "translator.chat.translate_button.label": "Μ",
   "translator.chat.translate_button.hover": "Κάνε κλικ για μετάφραση",
   "translator.chat.result_prefix": "【%s】 ",
@@ -8,6 +10,7 @@
   "translator.error.http_status": "§cΣφάλμα μετάφρασης: κωδικός κατάστασης API %s",
   "translator.error.html_response": "§cΣφάλμα μετάφρασης: το API επέστρεψε HTML. Έλεγξε URL/δικαιώματα/ρυθμίσεις GAS.",
   "translator.error.request": "§cΣφάλμα μετάφρασης: %s",
+  "translator.error.no_message": "§cΣφάλμα μετάφρασης: Δεν υπάρχει ακόμη μήνυμα για μετάφραση.",
   "screen.translator.settings.title": "Ρυθμίσεις MOD Μεταφραστή",
   "screen.translator.settings.api_url": "API URL",
   "screen.translator.settings.target_language": "Γλώσσα προορισμού",

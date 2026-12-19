@@ -1,6 +1,8 @@
 {
   "key.translator.settings": "Fordítómod beállításainak megnyitása",
+  "key.translator.translate_latest": "Legutóbbi chatüzenet fordítása",
   "category.translator": "Fordítómod",
+  "key.category.chat-translator-mod.translator": "Fordítómod",
   "translator.chat.translate_button.label": "F",
   "translator.chat.translate_button.hover": "Kattints a fordításhoz",
   "translator.chat.result_prefix": "【%s】 ",
@@ -8,6 +10,7 @@
   "translator.error.http_status": "§cFordítási hiba: API állapotkód %s",
   "translator.error.html_response": "§cFordítási hiba: az API HTML-t adott vissza. Ellenőrizd az URL-t/jogosultságot/GAS-beállításokat.",
   "translator.error.request": "§cFordítási hiba: %s",
+  "translator.error.no_message": "§cFordítási hiba: Még nincs lefordítható üzenet.",
   "screen.translator.settings.title": "Fordító MOD beállításai",
   "screen.translator.settings.api_url": "API URL",
   "screen.translator.settings.target_language": "Célnyelv",
