@@ -1,0 +1,19 @@
+plugins {
+	id 'net.neoforged.moddev' version "${moddev_version}"
+}
+
+neoForge {
+	version = project.neoforge_version
+
+	runs {
+		client {
+			client()
+		}
+	}
+
+	mods {
+		chat_translator_mod {
+			sourceSet sourceSets.main
+		}
+	}
+}

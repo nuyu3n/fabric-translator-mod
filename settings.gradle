@@ -4,7 +4,16 @@ pluginManagement {
 			name = 'Fabric'
 			url = 'https://maven.fabricmc.net/'
 		}
+		maven {
+			name = 'NeoForged'
+			url = 'https://maven.neoforged.net/releases/'
+		}
 		mavenCentral()
 		gradlePluginPortal()
 	}
 }
+
+rootProject.name = 'chat-translator-mod'
+
+// common/ は独立したプロジェクトではなく、各ローダーのビルドにソースごと取り込む
+include 'fabric', 'neoforge', 'forge'
