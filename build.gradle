@@ -1,93 +1,42 @@
-plugins {
-	id 'net.fabricmc.fabric-loom' version "${loom_version}"
-	id 'maven-publish'
-}
+// 3つのローダーに共通する設定。ローダー固有の設定は各フォルダの build.gradle にある。
+subprojects {
+	apply plugin: 'java'
 
-version = project.mod_version
-group = project.maven_group
+	version = rootProject.mod_version
+	group = rootProject.maven_group
 
-base {
-	archivesName = project.archives_base_name
-}
-
-repositories {
-	// Add repositories to retrieve artifacts from in here.
-	// You should only use this when depending on other mods because
-	// Loom adds the essential maven repositories to download Minecraft and libraries from automatically.
-	// See https://docs.gradle.org/current/userguide/declaring_repositories.html
-	// for more information about repositories.
-	maven {
-		url = "https://maven.terraformersmc.com/releases/"
+	base {
+		// 例: chat-translator-mod-neoforge-2.0.0+26.4.1.jar
+		archivesName = "${rootProject.archives_base_name}-${project.name}"
 	}
-}
 
-loom {
-	splitEnvironmentSourceSets()
+	sourceSets.main {
+		java.srcDir rootProject.file('common/src/main/java')
+		resources.srcDir rootProject.file('common/src/main/resources')
+	}
 
-	mods {
-		"modid" {
-			sourceSet sourceSets.main
-			sourceSet sourceSets.client
+	tasks.withType(JavaCompile).configureEach {
+		options.encoding = 'UTF-8'
+		options.release = 25
+	}
+
+	processResources {
+		def props = [
+				version          : project.version,
+				minecraft_version: rootProject.minecraft_version,
+				loader_version   : rootProject.loader_version,
+				neoforge_version : rootProject.neoforge_version,
+				forge_major      : rootProject.forge_version.tokenize('.')[0],
+		]
+		inputs.properties props
+		filesMatching(['fabric.mod.json', 'META-INF/*.toml']) {
+			expand props
 		}
 	}
 
-}
-
-dependencies {
-	// To change the versions see the gradle.properties file
-	minecraft "com.mojang:minecraft:${project.minecraft_version}"
-
-	// mappings の行は完全に削除してOKです
-
-	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
-	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
-	implementation "com.terraformersmc:modmenu:${project.modmenu_version}"
-}
-
-processResources {
-	inputs.property "version", project.version
-
-	filesMatching("fabric.mod.json") {
-		expand "version": inputs.properties.version
-	}
-}
-
-tasks.withType(JavaCompile).configureEach {
-	it.options.release = 25
-}
-
-java {
-	// Loom will automatically attach sourcesJar to a RemapSourcesJar task and to the "build" task
-	// if it is present.
-	// If you remove this line, sources will not be generated.
-	withSourcesJar()
-
-	sourceCompatibility = JavaVersion.VERSION_25
-	targetCompatibility = JavaVersion.VERSION_25
-}
-
-jar {
-	inputs.property "archivesName", project.base.archivesName
-
-	from("LICENSE") {
-		rename { "${it}_${inputs.properties.archivesName}"}
-	}
-}
-
-// configure the maven publication
-publishing {
-	publications {
-		create("mavenJava", MavenPublication) {
-			artifactId = project.archives_base_name
-			from components.java
+	jar {
+		from(rootProject.file('LICENSE')) {
+			rename { "${it}_${rootProject.archives_base_name}" }
 		}
-	}
-
-	// See https://docs.gradle.org/current/userguide/publishing_maven.html for information on how to set up publishing.
-	repositories {
-		// Add repositories to publish to here.
-		// Notice: This block does NOT have the same function as the block in the top level.
-		// The repositories here will be used for publishing your artifact, not for
-		// retrieving dependencies.
 	}
 }

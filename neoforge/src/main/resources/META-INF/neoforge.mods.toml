@@ -1,0 +1,31 @@
+license="Apache-2.0"
+issueTrackerURL="https://github.com/nuyu3n/fabric-translator-mod/issues"
+
+[[mods]]
+modId="chat_translator_mod"
+version="${version}"
+displayName="Chat Translator Mod"
+displayURL="https://modrinth.com/mod/translation-mod"
+iconFile="assets/chat-translator-mod/icon.png"
+bannerFile="assets/chat-translator-mod/icon.png"
+authors="Nuyuchi"
+description='''
+Translate chat messages and item tooltips with one click or key press, using your own Google Apps Script translation API.
+'''
+
+[[mixins]]
+config="chat-translator-mod.client.mixins.json"
+
+[[dependencies.chat_translator_mod]]
+modId="neoforge"
+type="required"
+versionRange="[${neoforge_version},)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.chat_translator_mod]]
+modId="minecraft"
+type="required"
+versionRange="[${minecraft_version},26.5)"
+ordering="NONE"
+side="CLIENT"

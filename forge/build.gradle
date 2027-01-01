@@ -1,0 +1,32 @@
+plugins {
+	id 'net.minecraftforge.gradle' version "${forgegradle_version}"
+}
+
+minecraft {
+	runs {
+		configureEach {
+			workingDir = layout.projectDirectory.dir('run')
+		}
+		register('client') {
+			// 開発環境では MANIFEST が無いので、Mixin の設定を引数で渡す
+			args '--mixin.config', 'chat-translator-mod.client.mixins.json'
+		}
+	}
+}
+
+repositories {
+	minecraft.mavenizer(it)
+	maven fg.forgeMaven
+	maven fg.minecraftLibsMaven
+	mavenCentral()
+}
+
+dependencies {
+	implementation minecraft.dependency("net.minecraftforge:forge:${minecraft_version}-${forge_version}")
+}
+
+jar {
+	manifest {
+		attributes 'MixinConfigs': 'chat-translator-mod.client.mixins.json'
+	}
+}

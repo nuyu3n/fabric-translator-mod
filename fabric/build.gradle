@@ -1,0 +1,25 @@
+plugins {
+	id 'net.fabricmc.fabric-loom' version "${loom_version}"
+}
+
+repositories {
+	maven {
+		url = 'https://maven.terraformersmc.com/releases/'
+	}
+}
+
+loom {
+	runs {
+		client {
+			// 以前と同じ run/ を使う
+			runDir = '../run'
+		}
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${minecraft_version}"
+	implementation "net.fabricmc:fabric-loader:${loader_version}"
+	implementation "net.fabricmc.fabric-api:fabric-api:${fabric_version}"
+	implementation "com.terraformersmc:modmenu:${modmenu_version}"
+}
